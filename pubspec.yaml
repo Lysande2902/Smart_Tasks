@@ -8,18 +8,25 @@ environment:
   flutter: ^3.35.0
 
 dependencies:
-  bloc: ^9.0.1
+  dio: ^5.4.0
   flutter:
     sdk: flutter
-  flutter_bloc: ^9.1.1
   flutter_localizations:
     sdk: flutter
+  flutter_riverpod: ^2.4.9
+  freezed_annotation: ^2.4.1
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
   intl: ^0.20.2
+  json_annotation: ^4.9.0
 
 dev_dependencies:
-  bloc_test: ^10.0.0
+  build_runner: ^2.4.7
   flutter_test:
     sdk: flutter
+  freezed: ^2.4.6
+  hive_generator: ^2.0.1
+  json_serializable: ^6.7.1
   mocktail: ^1.0.4
   very_good_analysis: ^10.0.0
 
